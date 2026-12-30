@@ -108,7 +108,7 @@ const ESSENZA_DATA = {
     { num: "08", title: "Polissonografia Domiciliar", desc: "Avaliação diagnóstica do sono realizada no conforto do domicílio do paciente por meio de dispositivos portáteis de alta precisão, permitindo investigar ronco, apneia obstrutiva e distúrbios respiratórios do sono." },
     { num: "09", title: "Terapias Injetáveis, Soroterapia e Cuidados Complementares", desc: "Administração segura de medicações intramusculares, subcutâneas e endovenosas (soroterapia) rigorosamente prescritas após avaliação médica, além de tratamento conservador do lipedema e cuidados complementares." }
   ],
-  team: [
+    team: [
     {
       role: "ENFERMAGEM CLÍNICA",
       name: "Isabella Gregório",
@@ -126,7 +126,7 @@ const ESSENZA_DATA = {
     {
       role: "PSICOLOGIA • CRP 14/10890",
       name: "Analice Brunhari Batista",
-      photo: "assets/psi-analice.jpg",
+      photo: "assets/psi-analice.jpeg",
       desc: "Atendimento psicológico fundamentado na Terapia Cognitivo-Comportamental (TCC), presencial e online.",
       items: [
         "Tratamento da ansiedade, depressão e questões emocionais",
@@ -139,7 +139,7 @@ const ESSENZA_DATA = {
     {
       role: "ESTÉTICA E TECNOLOGIA LASER",
       name: "Sabrina Alves",
-      photo: "assets/est-sabrina.jpg",
+      photo: "assets/est-sabrina.jpeg",
       desc: "Cuidados faciais, corporais e protocolos estéticos avançados associados na Clínica Essenza.",
       items: [
         "Depilação a laser e remoção de tatuagem",
@@ -153,7 +153,7 @@ const ESSENZA_DATA = {
     {
       role: "ACUPUNTURA MÉDICA • CRM-MS 14795",
       name: "Dr. Hiago Anderson Menezes Veríssimo",
-      photo: "assets/dr-hiago.jpg",
+      photo: "assets/dr-hiago.jpeg",
       desc: "Atendimento médico em acupuntura às terças-feiras com horário marcado, voltado ao equilíbrio físico e emocional.",
       items: [
         "Alívio de dores musculoesqueléticas",
@@ -167,7 +167,7 @@ const ESSENZA_DATA = {
     {
       role: "FISIOTERAPIA • CREFITO 437212-F",
       name: "Fabiana Martins",
-      photo: "assets/fisio-fabiana.jpg",
+      photo: "assets/fisio-fabiana.jpeg",
       desc: "Atuação fisioterapêutica dedicada ao alívio de tensões musculares, mobilidade e bem-estar corporal.",
       items: [
         "Auriculoterapia",
@@ -180,7 +180,7 @@ const ESSENZA_DATA = {
     {
       role: "NUTRIÇÃO CLÍNICA • CRN 62744",
       name: "Sheila Norlok",
-      photo: "assets/nutri-sheila.jpg",
+      photo: "assets/nutri-sheila.jpeg",
       desc: "Nutricionista clínica especializada em promover saúde, bem-estar e qualidade de vida através de alimentação equilibrada.",
       items: [
         "Emagrecimento saudável e sustentável",
