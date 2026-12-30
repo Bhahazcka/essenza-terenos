@@ -107,19 +107,19 @@ document.addEventListener('DOMContentLoaded', function () {
         '<a href="' + ESSENZA_DATA.links.facebookClinica + '" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" data-sound="click">Facebook Essenza Terenos</a>';
     }
 
-        var mapContainer = document.getElementById('mapContainer');
+    var mapContainer = document.getElementById('mapContainer');
     if (mapContainer) {
-      var bbox = '-54.8680,-20.4480,-54.8520,-20.4360';
-      var marker = '-20.4422,-54.8603';
-      var osmUrl = 'https://openstreetmap.org' + bbox + '&layer=mapnik&marker=' + marker;
-      var gmapsLink = 'https://google.com' + encodeURIComponent('Rua Dom Aquino, 215, Terenos - MS, 79190-003');
+      var gmapsUrl = 'https://google.com' + encodeURIComponent('Rua Dom Aquino, 215, Terenos - MS, 79190-003');
       mapContainer.innerHTML =
-        '<div class="map-frame-inner">' +
-          '<iframe title="Localização Clínica Essenza Terenos MS" src="' + osmUrl + '" width="100%" height="100%" style="border:0;" loading="lazy"></iframe>' +
-          '<a href="' + gmapsLink + '" target="_blank" rel="noopener noreferrer" class="map-external-btn" data-sound="click">Ver rota no Google Maps ↗</a>' +
+        '<div style="height:100%;min-height:360px;background:#F7F4ED;border:1px solid rgba(166,139,97,0.3);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:2.5rem;text-align:center;">' +
+          '<svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="#A68B61" stroke-width="1.4" style="margin-bottom:1rem;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>' +
+          '<span style="font-size:0.7rem;letter-spacing:0.16em;text-transform:uppercase;color:#876E48;font-weight:600;margin-bottom:0.5rem;">LOCALIZAÇÃO CENTRAL</span>' +
+          '<h3 style="font-family:Cormorant Garamond,Georgia,serif;font-size:1.75rem;font-weight:600;color:#1C1B19;margin-bottom:0.5rem;">Rua Dom Aquino, 215</h3>' +
+          '<p style="color:#524C44;font-size:0.95rem;margin-bottom:1.75rem;">Centro • Terenos – Mato Grosso do Sul<br>CEP: 79190-003</p>' +
+          '<a href="' + gmapsUrl + '" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-sound="click">Abrir no Google Maps ↗</a>' +
         '</div>';
     }
-
+  }
 
   var audioCtx = null;
   var soundEnabled = true;
