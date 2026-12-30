@@ -107,11 +107,19 @@ document.addEventListener('DOMContentLoaded', function () {
         '<a href="' + ESSENZA_DATA.links.facebookClinica + '" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" data-sound="click">Facebook Essenza Terenos</a>';
     }
 
-    var mapContainer = document.getElementById('mapContainer');
-    if (mapContainer && ESSENZA_DATA.links.mapsEmbed) {
-      mapContainer.innerHTML = '<iframe title="Mapa Clínica Essenza" src="' + ESSENZA_DATA.links.mapsEmbed + '" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>';
+        var mapContainer = document.getElementById('mapContainer');
+    if (mapContainer) {
+      var bbox = '-54.8680,-20.4480,-54.8520,-20.4360';
+      var marker = '-20.4422,-54.8603';
+      var osmUrl = 'https://openstreetmap.org' + bbox + '&layer=mapnik&marker=' + marker;
+      var gmapsLink = 'https://google.com' + encodeURIComponent('Rua Dom Aquino, 215, Terenos - MS, 79190-003');
+      mapContainer.innerHTML =
+        '<div class="map-frame-inner">' +
+          '<iframe title="Localização Clínica Essenza Terenos MS" src="' + osmUrl + '" width="100%" height="100%" style="border:0;" loading="lazy"></iframe>' +
+          '<a href="' + gmapsLink + '" target="_blank" rel="noopener noreferrer" class="map-external-btn" data-sound="click">Ver rota no Google Maps ↗</a>' +
+        '</div>';
     }
-  }
+
 
   var audioCtx = null;
   var soundEnabled = true;
