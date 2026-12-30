@@ -1,10 +1,9 @@
 const ESSENZA_DATA = {
-  const ESSENZA_DATA = {
   links: {
-    whatsappBase: 'https://' + 'wa.me/5567999106817?text=',
-    instagramClinica: 'https://' + 'https://instagram.com',
-    facebookClinica: 'https://' + 'https://facebook.com',
-    googleMapsExact: 'https://' + 'https://google.com' + encodeURIComponent('Rua Dom Aquino, 215, Centro, Terenos - MS, 79190-003')
+    whatsappBase: "wa.me/5567999106817?text=",
+    instagramClinica: "https://instagram.com",
+    facebookClinica: "https://facebook.com",
+    googleMapsExact: "https://google.com" + encodeURIComponent("Rua Dom Aquino, 215, Centro, Terenos - MS, 79190-003")
   },
 
   mvv: [
@@ -108,7 +107,7 @@ const ESSENZA_DATA = {
     { num: "08", title: "Polissonografia Domiciliar", desc: "Avaliação diagnóstica do sono realizada no conforto do domicílio do paciente por meio de dispositivos portáteis de alta precisão, permitindo investigar ronco, apneia obstrutiva e distúrbios respiratórios do sono." },
     { num: "09", title: "Terapias Injetáveis, Soroterapia e Cuidados Complementares", desc: "Administração segura de medicações intramusculares, subcutâneas e endovenosas (soroterapia) rigorosamente prescritas após avaliação médica, além de tratamento conservador do lipedema e cuidados complementares." }
   ],
-    team: [
+  team: [
     {
       role: "ENFERMAGEM CLÍNICA",
       name: "Isabella Gregório",
