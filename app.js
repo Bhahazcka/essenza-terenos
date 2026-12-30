@@ -122,11 +122,13 @@ document.addEventListener('DOMContentLoaded', () => {
       `;
     }
 
-            const mapContainer = document.getElementById('mapContainer');
+               const mapContainer = document.getElementById('mapContainer');
     if (mapContainer) {
-      const q = encodeURIComponent('Rua Dom Aquino, 215, Terenos - MS, 79190-003');
-      mapContainer.innerHTML = `<iframe title="Mapa Clínica Essenza" src="https://google.com{q}&t=&z=16&ie=UTF8&iwloc=&output=embed" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>`;
+      const addr = encodeURIComponent('Rua Dom Aquino, 215, Terenos - MS, 79190-003');
+      const mapUrl = 'https://google.com' + addr + '&t=&z=16&ie=UTF8&iwloc=&output=embed';
+      mapContainer.innerHTML = '<iframe title="Mapa Clínica Essenza" src="' + mapUrl + '" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>';
     }
+
 
   // 6. Motor de Audio Sutil (Web Audio API)
   class EssenzaAudioEngine {
