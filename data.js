@@ -96,6 +96,7 @@ const ESSENZA_DATA = {
       ctaMsg: "Olá, gostaria de agendar uma consulta noturna com o Dr. André Vitor."
     }
   ],
+
   services: [
     { num: "01", title: "Consultas Médicas e Check-up Preventivo", desc: "Atendimento clínico abrangente voltado à prevenção de doenças crônicas, solicitação e interpretação criteriosa de exames laboratoriais e de imagem, diagnóstico preciso e acompanhamento longitudinal da saúde." },
     { num: "02", title: "Emagrecimento e Saúde Metabólica", desc: "Tratamento médico individualizado do sobrepeso, obesidade, resistência à insulina, esteatose hepática e dislipidemias, com foco na preservação de massa muscular e monitoramento periódico da composição corporal." },
@@ -107,7 +108,6 @@ const ESSENZA_DATA = {
     { num: "08", title: "Polissonografia Domiciliar", desc: "Avaliação diagnóstica do sono realizada no conforto do domicílio do paciente por meio de dispositivos portáteis de alta precisão, permitindo investigar ronco, apneia obstrutiva e distúrbios respiratórios do sono." },
     { num: "09", title: "Terapias Injetáveis, Soroterapia e Cuidados Complementares", desc: "Administração segura de medicações intramusculares, subcutâneas e endovenosas (soroterapia) rigorosamente prescritas após avaliação médica, além de tratamento conservador do lipedema e cuidados complementares." }
   ],
-
   team: [
     {
       role: "ENFERMAGEM CLÍNICA",
@@ -148,9 +148,6 @@ const ESSENZA_DATA = {
         "Despigmentação de micropigmentação"
       ],
       instagram: "https://instagram.com",
-      handle: "@sabrinalves.estetica ↗"
-    }
-          instagram: "https://instagram.com",
       handle: "@sabrinalves.estetica ↗"
     },
     {
@@ -196,5 +193,3 @@ const ESSENZA_DATA = {
   ]
 };
 
-  ]
-};
