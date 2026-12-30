@@ -338,3 +338,100 @@ a { color: inherit; text-decoration: none; }
   background-color: var(--accent-bronze-dark);
   transform: translateY(-1px);
 }
+/* ==========================================================================
+   BLINDAJE RESPONSIVE TOTAL (iOS / iPHONE, ANDROID, TABLETS, LAPTOPS Y PC)
+   ========================================================================== */
+html,
+body {
+  max-width: 100%;
+  overflow-x: clip;
+  -webkit-text-size-adjust: 100%;
+}
+
+main,
+section,
+header,
+footer {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+/* Evita que textos largos o badges empujen el ancho en pantallas estrechas */
+.hero-title,
+.section-title,
+.founder-name,
+.team-info h3,
+.service-trigger h3,
+.info-row p,
+.footer-legal {
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
+
+.hero-visual,
+.editorial-frame,
+.frame-card,
+.founder-card,
+.team-card,
+.map-container {
+  min-width: 0;
+  width: 100%;
+}
+
+/* Ajuste específico para iPhone (Safari iOS) y móviles Android */
+@media (max-width: 768px) {
+  .container {
+    padding-left: max(1.15rem, env(safe-area-inset-left));
+    padding-right: max(1.15rem, env(safe-area-inset-right));
+  }
+
+  .hero-cross-watermark {
+    width: 260px;
+    height: 260px;
+    right: -15%;
+    top: 4%;
+  }
+
+  .frame-card {
+    padding: 1.5rem;
+  }
+
+  .frame-quote {
+    font-size: 1.25rem;
+  }
+
+  .founder-body,
+  .team-info,
+  .mvv-card {
+    padding: 1.4rem;
+  }
+
+  .social-pill,
+  .schedule-badge {
+    white-space: normal;
+  }
+
+  .whatsapp-float {
+    bottom: max(1.15rem, env(safe-area-inset-bottom));
+    right: max(1.15rem, env(safe-area-inset-right));
+  }
+
+  .site-footer {
+    padding-bottom: max(2.25rem, env(safe-area-inset-bottom));
+  }
+}
+
+/* Tablets (iPad / Android Tab) */
+@media (min-width: 641px) and (max-width: 1024px) {
+  .founders-grid {
+    grid-template-columns: 1fr;
+    max-width: 680px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .team-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
