@@ -303,3 +303,38 @@ a { color: inherit; text-decoration: none; }
   .whatsapp-tooltip { display: none; }
   .whatsapp-float { padding: 0.9rem; }
 }
+/* Mapa integrado al tono canela editorial */
+.map-frame-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 380px;
+  background-color: var(--bg-canela-deep);
+  overflow: hidden;
+}
+
+.map-frame-inner iframe {
+  filter: sepia(34%) hue-rotate(-8deg) saturate(78%) brightness(94%) contrast(94%);
+  mix-blend-mode: multiply;
+}
+
+.map-external-btn {
+  position: absolute;
+  bottom: 1rem;
+  right: 1rem;
+  background-color: var(--text-ink);
+  color: var(--bg-canela-light);
+  border: 1px solid var(--accent-bronze);
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  padding: 0.55rem 1rem;
+  border-radius: var(--radius-sm);
+  box-shadow: 0 6px 18px rgba(28, 27, 25, 0.22);
+  transition: var(--transition);
+}
+
+.map-external-btn:hover {
+  background-color: var(--accent-bronze-dark);
+  transform: translateY(-1px);
+}
