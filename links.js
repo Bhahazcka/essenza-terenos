@@ -35,9 +35,11 @@ document.addEventListener('DOMContentLoaded', function () {
         a.href = proto + igDomain + 'sabrinalves.estetica';
       }
 
-      // 3. Facebook oficial
+            // 3. Facebook oficial de la clínica
       if (txt.indexOf('Facebook Essenza') !== -1) {
-        a.href = proto + fbDomain + 'search/top?q=Essenza%20Terenos';
+        a.href = proto + fbDomain + 'share/19sVmkyKWr/?mibextid=wwXIfr';
+      }
+
       }
 
       // 4. Google Maps con la dirección exacta de la clínica
