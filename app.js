@@ -1,6 +1,11 @@
 document.addEventListener('DOMContentLoaded', function () {
+  function toHttps(path) {
+    if (!path) return '';
+    return path.indexOf('http') === 0 ? path : 'https://' + path;
+  }
+
   if (typeof ESSENZA_DATA !== 'undefined') {
-    var waBase = 'https://wa.me';
+    var waBase = toHttps(ESSENZA_DATA.links.whatsappBase);
 
     var mvvContainer = document.getElementById('mvvContainer');
     if (mvvContainer) {
@@ -18,7 +23,7 @@ document.addEventListener('DOMContentLoaded', function () {
       foundersContainer.innerHTML = ESSENZA_DATA.founders.map(function (doc) {
         var waUrl = waBase + encodeURIComponent(doc.ctaMsg);
         var badgeHtml = doc.instagram
-          ? '<a href="' + doc.instagram + '" target="_blank" rel="noopener noreferrer" class="social-pill" data-sound="click"><span>' + doc.instagramHandle + '</span></a>'
+          ? '<a href="' + toHttps(doc.instagram) + '" target="_blank" rel="noopener noreferrer" class="social-pill" data-sound="click"><span>' + doc.instagramHandle + '</span></a>'
           : '<span class="schedule-badge">' + doc.badgeText + '</span>';
 
         var tagsHtml = doc.tags.map(function (t) { return '<li>' + t + '</li>'; }).join('');
@@ -71,7 +76,7 @@ document.addEventListener('DOMContentLoaded', function () {
       teamContainer.innerHTML = ESSENZA_DATA.team.map(function (member) {
         var itemsHtml = member.items.map(function (i) { return '<li>' + i + '</li>'; }).join('');
         var linkHtml = member.instagram
-          ? '<a href="' + member.instagram + '" target="_blank" rel="noopener noreferrer" class="team-link" data-sound="click">' + member.handle + '</a>'
+          ? '<a href="' + toHttps(member.instagram) + '" target="_blank" rel="noopener noreferrer" class="team-link" data-sound="click">' + member.handle + '</a>'
           : '';
         return '<article class="team-card">' +
           '<div class="team-photo"><img src="' + member.photo + '" alt="' + member.name + '" onerror="this.style.display=\'none\'; this.parentElement.classList.add(\'img-placeholder\');"></div>' +
@@ -103,13 +108,13 @@ document.addEventListener('DOMContentLoaded', function () {
     var socialBar = document.getElementById('socialBarContainer');
     if (socialBar) {
       socialBar.innerHTML =
-        '<a href="' + ESSENZA_DATA.links.instagramClinica + '" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" data-sound="click">Instagram @essenza.terenosms</a>' +
-        '<a href="' + ESSENZA_DATA.links.facebookClinica + '" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" data-sound="click">Facebook Essenza Terenos</a>';
+        '<a href="' + toHttps(ESSENZA_DATA.links.instagramClinica) + '" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" data-sound="click">Instagram @essenza.terenosms</a>' +
+        '<a href="' + toHttps(ESSENZA_DATA.links.facebookClinica) + '" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" data-sound="click">Facebook Essenza Terenos</a>';
     }
 
     var mapContainer = document.getElementById('mapContainer');
     if (mapContainer) {
-      var gmapsUrl = 'https://google.com' + encodeURIComponent('Rua Dom Aquino, 215, Terenos - MS, 79190-003');
+      var gmapsUrl = toHttps(ESSENZA_DATA.links.googleMapsExact);
       mapContainer.innerHTML =
         '<div style="height:100%;min-height:360px;background:#F7F4ED;border:1px solid rgba(166,139,97,0.3);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:2.5rem;text-align:center;">' +
           '<svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="#A68B61" stroke-width="1.4" style="margin-bottom:1rem;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>' +
