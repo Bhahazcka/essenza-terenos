@@ -122,12 +122,11 @@ document.addEventListener('DOMContentLoaded', () => {
       `;
     }
 
-    const mapContainer = document.getElementById('mapContainer');
+        const mapContainer = document.getElementById('mapContainer');
     if (mapContainer) {
-      mapContainer.innerHTML = `<iframe title="Mapa Clínica Essenza Terenos MS" src="src="https://google.com"
-width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>`;
+      mapContainer.innerHTML = `<iframe title="Mapa Clínica Essenza Terenos MS" src="https://google.com" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>`;
     }
-  }
+
 
   // 6. Motor de Audio Sutil (Web Audio API)
   class EssenzaAudioEngine {
