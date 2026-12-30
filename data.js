@@ -150,5 +150,51 @@ const ESSENZA_DATA = {
       instagram: "https://instagram.com",
       handle: "@sabrinalves.estetica ↗"
     }
+          instagram: "https://instagram.com",
+      handle: "@sabrinalves.estetica ↗"
+    },
+    {
+      role: "ACUPUNTURA MÉDICA • CRM-MS 14795",
+      name: "Dr. Hiago Anderson Menezes Veríssimo",
+      photo: "assets/dr-hiago.jpg",
+      desc: "Atendimento médico em acupuntura às terças-feiras com horário marcado, voltado ao equilíbrio físico e emocional.",
+      items: [
+        "Alívio de dores musculoesqueléticas",
+        "Redução do estresse e da ansiedade",
+        "Melhora da qualidade do sono",
+        "Equilíbrio da saúde física e emocional"
+      ],
+      instagram: null,
+      handle: null
+    },
+    {
+      role: "FISIOTERAPIA • CREFITO 437212-F",
+      name: "Fabiana Martins",
+      photo: "assets/fisio-fabiana.jpg",
+      desc: "Atuação fisioterapêutica dedicada ao alívio de tensões musculares, mobilidade e bem-estar corporal.",
+      items: [
+        "Auriculoterapia",
+        "Massagem Terapêutica e liberação miofascial",
+        "Terapia Manual Integral (TMI)"
+      ],
+      instagram: null,
+      handle: null
+    },
+    {
+      role: "NUTRIÇÃO CLÍNICA • CRN 62744",
+      name: "Sheila Norlok",
+      photo: "assets/nutri-sheila.jpg",
+      desc: "Nutricionista clínica especializada em promover saúde, bem-estar e qualidade de vida através de alimentação equilibrada.",
+      items: [
+        "Emagrecimento saudável e sustentável",
+        "Saúde intestinal e absorção de nutrientes",
+        "Reeducação alimentar e acompanhamento nutricional"
+      ],
+      instagram: null,
+      handle: null
+    }
+  ]
+};
+
   ]
 };
