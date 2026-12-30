@@ -1,10 +1,10 @@
 const ESSENZA_DATA = {
+  const ESSENZA_DATA = {
   links: {
-    whatsappBase: "https://wa.me",
-    whatsappGeneral: "https://wa.me.",
-    instagramClinica: "https://instagram.com",
-    facebookClinica: "https://facebook.com",
-    mapsEmbed: "https://google.com"
+    whatsappBase: 'https://' + 'wa.me/5567999106817?text=',
+    instagramClinica: 'https://' + 'https://instagram.com',
+    facebookClinica: 'https://' + 'https://facebook.com',
+    googleMapsExact: 'https://' + 'https://google.com' + encodeURIComponent('Rua Dom Aquino, 215, Centro, Terenos - MS, 79190-003')
   },
 
   mvv: [
